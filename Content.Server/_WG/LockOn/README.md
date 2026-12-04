@@ -54,6 +54,7 @@ Tuning lives on `WGLockOnComponent.MaxRange` (2560 m by default; a held lock cle
 - [`Content.Client/_WG/LockOn/FireControlConsoleBoundUserInterface.LockOn.cs`](../../../Content.Client/_WG/LockOn/FireControlConsoleBoundUserInterface.LockOn.cs)
 - [`Content.Client/_WG/LockOn/ShuttleConsoleBoundUserInterface.LockOn.cs`](../../../Content.Client/_WG/LockOn/ShuttleConsoleBoundUserInterface.LockOn.cs)
 - [`Content.Client/_WG/LockOn/ShuttleNavControl.LockOn.cs`](../../../Content.Client/_WG/LockOn/ShuttleNavControl.LockOn.cs)
+- [`Content.Client/_WG/LockOn/WGLockOnOverlay.cs`](../../../Content.Client/_WG/LockOn/WGLockOnOverlay.cs)
 
 ### Integration tests
 
@@ -67,12 +68,14 @@ Tuning lives on `WGLockOnComponent.MaxRange` (2560 m by default; a held lock cle
 
 - [`Content.Client/_Mono/FireControl/UI/FireControlConsoleBoundUserInterface.cs`](../../../Content.Client/_Mono/FireControl/UI/FireControlConsoleBoundUserInterface.cs)
   - the lock overlay and its middle-click input.
+  - cursor tracking gets its own event so a throttled move never reads as a lock click.
   - lock clicks and the shared lock overlay on the gunnery radar.
 - [`Content.Client/_Mono/FireControl/UI/FireControlNavControl.cs`](../../../Content.Client/_Mono/FireControl/UI/FireControlNavControl.cs): route throttled cursor moves to a separate event so they cannot trigger lock requests.
 - [`Content.Client/Shuttles/BUI/ShuttleConsoleBoundUserInterface.cs`](../../../Content.Client/Shuttles/BUI/ShuttleConsoleBoundUserInterface.cs): lock clicks and the shared lock overlay on the helm radar.
+- [`Content.Client/Shuttles/UI/ShuttleNavControl.xaml.cs`](../../../Content.Client/Shuttles/UI/ShuttleNavControl.xaml.cs): cursor moves raise their own event, apart from clicks.
 - [`Content.Server/_Mono/FireControl/FireControlSystem.Console.cs`](../../_Mono/FireControl/FireControlSystem.Console.cs): hand the ship's lock to the weapons this command fires.
 - [`Content.Server/_Mono/FireControl/FireControlSystem.TargetGuided.cs`](../../_Mono/FireControl/FireControlSystem.TargetGuided.cs)
-  - a missile fired under the ship's lock seeks that target.
   - a missile fired under the ship's lock tracks that target, not the cursor.
+  - a missile fired under the ship's lock seeks that target.
 
 <!-- WOLFGATE-GENERATED END -->

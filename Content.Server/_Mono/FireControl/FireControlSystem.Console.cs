@@ -4,7 +4,7 @@
 using Content.Server._Mono.Ships.Systems;
 using Content.Server.Administration.Logs;
 using Content.Server.Shuttles.Systems;
-using Content.Server._WG.LockOn;
+using Content.Server._WG.LockOn; // WOLFGATE(LockOn)
 using Content.Shared._Mono.FireControl;
 using Content.Shared._Mono.Ships.Components;
 using Content.Shared.Database;

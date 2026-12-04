@@ -29,6 +29,7 @@ public sealed partial class FireControlConsoleBoundUserInterface : BoundUserInte
         _window.OnServerRefresh += OnRefreshServer;
         _window.CombatMessage += SendMessage; // WOLFGATE(CombatConsole): send group and flare commands through the console UI.
 
+        // WOLFGATE(LockOn): cursor tracking gets its own event so a throttled move never reads as a lock click.
         _window.Radar.OnRadarCursorMove += (coords) =>
         {
             var netCoords = EntMan.GetNetCoordinates(coords);
