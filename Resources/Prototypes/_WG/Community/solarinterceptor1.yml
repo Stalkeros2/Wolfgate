@@ -1,0 +1,42 @@
+# Vessel prototype made in mapping mode from "SolarInterceptor1". Check every field before it goes in the game.
+# Grid: put SolarInterceptor1.yml at Resources/SharedMaps/_WG/Community/solarinterceptor1.yml
+# Prototype: put this file, SolarInterceptor1.vessel.yml, at Resources/Prototypes/_WG/Community/solarinterceptor1.yml
+# Guessed from the grid (157 tiles), not set by the mapper: category. Check them.
+# Set by the mapper in the export wizard: name, description, price, class, group, engine, access, requireCrew.
+
+- type: vessel
+  id: WGSolarInterceptor1
+  parent: BaseVessel
+  name: 'SolarInterceptor1'
+  description: 'An experimental two-seater spaceframe chock full of guided weapons for short to long range combat, though its singular nearly decorative gun and lack of sufficient shielding leaves one vulnerable up close. Comes with two Vanyk and Vespera pods, as well as an AC-35 chaingun and flares for missile defense. Product of Advanced Long Reach Interceptor program.'
+  price: 102000 # appraised at 36865
+  category: Small # 157 tiles
+  group: Shipyard
+  requireCrew: true
+  shuttlePath: /SharedMaps/_WG/Community/solarinterceptor1.yml
+  guidebookPage: null
+  class:
+  - Fighter
+  - Patrol
+  - Pursuit
+  - Escort
+  engine:
+  - Uranium
+
+- type: gameMap
+  id: WGSolarInterceptor1
+  mapName: 'SolarInterceptor1'
+  mapPath: /SharedMaps/_WG/Community/solarinterceptor1.yml
+  minPlayers: 0
+  stations:
+    WGSolarInterceptor1:
+      stationProto: StandardFrontierVessel
+      components:
+      - type: StationNameSetup
+        mapNameTemplate: 'SolarInterceptor1 {1}'
+        nameGenerator:
+          !type:NanotrasenNameGenerator
+          prefixCreator: '14'
+      - type: StationJobs
+        availableJobs:
+          Contractor: [ 0, 0 ]
