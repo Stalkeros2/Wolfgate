@@ -172,6 +172,7 @@ share from its slot, or from the counter of a trader hosting it (`ShipyardHostCa
 - [`Resources/Prototypes/_FarHorizons/Entities/Structures/Power/Generation/FissionGenerator/turbine.yml`](../../../Resources/Prototypes/_FarHorizons/Entities/Structures/Power/Generation/FissionGenerator/turbine.yml): turbines respawn these every tick, so a saved ship must not keep duplicates that unanchor the turbine on reload
 - [`Resources/Prototypes/_Mono/Entities/Objects/Devices/ship_vouchers.yml`](../../../Resources/Prototypes/_Mono/Entities/Objects/Devices/ship_vouchers.yml)
   - New WG T0 Ships
+  - New WG T1 Ships
   - new CASC T0 ships on the Colonial voucher
   - new CASC T1 ships on the Colonial voucher
 - [`Resources/Prototypes/_Mono/Entities/Structures/Machines/Computers/shipyard.yml`](../../../Resources/Prototypes/_Mono/Entities/Structures/Machines/Computers/shipyard.yml): Mudskipper is a UBM ship, removes it from Zvezda
