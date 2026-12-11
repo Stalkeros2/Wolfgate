@@ -1,17 +1,16 @@
-# Vessel prototype made in mapping mode from "SolarInterceptor1". Check every field before it goes in the game.
-# Grid: put SolarInterceptor1.yml at Resources/SharedMaps/_WG/Community/solarinterceptor1.yml
-# Prototype: put this file, SolarInterceptor1.vessel.yml, at Resources/Prototypes/_WG/Community/solarinterceptor1.yml
-# Guessed from the grid (157 tiles), not set by the mapper: category. Check them.
-# Set by the mapper in the export wizard: name, description, price, class, group, engine, access, requireCrew.
+# Original author: Stalkeros (Discord)
+# <<Have you found your reason to fight yet, buddy?>>
 
 - type: vessel
   id: WGSolarInterceptor1
   parent: BaseVessel
-  name: 'SolarInterceptor1'
+  name: 'ND X/F-11 Strike Wyvern'
   description: 'An experimental two-seater spaceframe chock full of guided weapons for short to long range combat, though its singular nearly decorative gun and lack of sufficient shielding leaves one vulnerable up close. Comes with two Vanyk and Vespera pods, as well as an AC-35 chaingun and flares for missile defense. Product of Advanced Long Reach Interceptor program.'
-  price: 102000 # appraised at 36865
+  price: 102000 # appraised at roughly 81600 (and some change) post-init so added vaguely ok +25% markup
+  purchasable: false # voucher only - T1
   category: Small # 157 tiles
-  group: Shipyard
+  group: Security
+  access: Tsfmc
   requireCrew: true
   shuttlePath: /SharedMaps/_WG/Community/solarinterceptor1.yml
   guidebookPage: null
@@ -22,10 +21,12 @@
   - Escort
   engine:
   - Uranium
+  company:
+  - TSF
 
 - type: gameMap
   id: WGSolarInterceptor1
-  mapName: 'SolarInterceptor1'
+  mapName: 'ND X/F-11 Strike Wyvern'
   mapPath: /SharedMaps/_WG/Community/solarinterceptor1.yml
   minPlayers: 0
   stations:
@@ -33,10 +34,10 @@
       stationProto: StandardFrontierVessel
       components:
       - type: StationNameSetup
-        mapNameTemplate: 'SolarInterceptor1 {1}'
+        mapNameTemplate: 'X/F-11 Strike Wyvern TSFN{1}'
         nameGenerator:
           !type:NanotrasenNameGenerator
           prefixCreator: '14'
       - type: StationJobs
         availableJobs:
-          Contractor: [ 0, 0 ]
+          Deputy: [ 0, 0 ]
